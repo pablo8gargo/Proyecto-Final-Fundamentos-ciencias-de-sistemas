@@ -1,0 +1,7 @@
+zona,modelo,fuera_dominio_colocacion,epsilon_presas,epsilon_depredadores
+interpolacion,NN,False,0.237301557992765,0.2147504017542835
+interpolacion,PINN global,False,0.11985346660355005,0.17188878547189393
+interpolacion,"PINN colocacion [0,T/2]",False,0.10963227946665098,0.142698111894153
+extrapolacion_datos,NN,False,0.17405576113535284,0.07118392231973455
+extrapolacion_datos,PINN global,False,0.013708024746303098,0.01836952864813904
+extrapolacion_datos,"PINN colocacion [0,T/2]",True,0.026929687880092108,0.0183139169384123
