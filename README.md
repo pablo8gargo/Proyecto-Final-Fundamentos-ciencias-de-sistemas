@@ -1,7 +1,10 @@
 # Comparación de NN y PINN en un sistema depredador-presa
 
 Proyecto final de Fundamentos de Ciencias de Sistemas, Ingeniería de Sistemas.  
-**Autor:** Pablo Garzon Gomez.
+**Autor:** Pablo Garzon Gomez  
+**Código estudiantil:** 20232020341  
+**Universidad:** Universidad Distrital Francisco José de Caldas  
+**Profesor:** Duvan Andres Tellez Castro
 
 El programa compara una red neuronal convencional (NN) y una red informada por la física (PINN) al predecir las poblaciones de presas y depredadores a partir de pocas observaciones con ruido.
 
