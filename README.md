@@ -3,7 +3,7 @@
 Proyecto final de Fundamentos de Ciencias de Sistemas, Ingeniería de Sistemas.  
 **Autor:** Pablo Garzon Gomez.
 
-El programa compara una red neuronal convencional (NN) y una red informada por la física (PINN) al predecir las poblaciones de presas y depredadores a partir de pocas observaciones con ruido. El sistema usa el modelo de Holling tipo II del apartado E del enunciado.
+El programa compara una red neuronal convencional (NN) y una red informada por la física (PINN) al predecir las poblaciones de presas y depredadores a partir de pocas observaciones con ruido.
 
 ## Ejecución en Windows
 
